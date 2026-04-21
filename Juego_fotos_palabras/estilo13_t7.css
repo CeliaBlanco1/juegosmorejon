@@ -1,0 +1,71 @@
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+.fotos,
+.textos {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.origen,
+.destino {
+  position: relative;
+  margin: 20px;
+  padding: 20px;
+  border: solid black 1px;
+  width: 200px;
+  height: 135px;
+}
+
+.destino {
+  border: solid rgb(212, 14, 80) 1px;
+}
+
+.textos {
+  position: absolute;
+  top: 0;
+  left: 30vw;
+}
+
+p {
+  font-size: 1.5em;
+  text-align: center;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande',
+    'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  color: rgb(212, 14, 80);
+  font-size: 2em;
+}
+
+.opaco {
+  opacity: 0;
+}
+
+.o1 {
+  order: 3;
+  background-image: url(./img/perro.jpg);
+  background-position: center;
+  background-size: 100%;
+}
+
+.o2 {
+  order: 2;
+  background-image: url(./img/gato.jpg);
+  background-size: 100%;
+  background-position: center;
+}
+
+.o3 {
+  background-image: url(./img/ardilla.jpg);
+  background-size: 100%;
+  background-position: center;
+}
+
+.o4 {
+  background-image: url(./img/raton.jpg);
+  background-size: 100%;
+  background-position: center;
+}
